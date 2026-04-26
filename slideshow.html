@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slideshow - CinéExplorateur</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Ciné<span>Explorateur</span></div>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="contact.html">Contact</a>
+            <a href="slideshow.html">Slideshow</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="slideshow">
+            <h1>Films en Vedette</h1>
+            <div class="slideshow-container">
+                <div class="slide active">
+                    <img src="https://m.media-amazon.com/images/S/pv-target-images/e517ef1200967f6a07bad241d66d0c59a2941e54110fcd7ed4926a9d83cdc636.jpg" alt="Spider-Man: No Way Home">
+                    <div class="slide-info">
+                        <h2>Spider-Man: No Way Home</h2>
+                        <p>Pour la première fois, Spider-Man est démasqué. Il demande l'aide de Doctor Strange...</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTQ1OTVmNTQtMWNjYi00ZDJlLWE1NTgtNjE0MDVhZGI3NTBmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Oppenheimer">
+                    <div class="slide-info">
+                        <h2>Oppenheimer</h2>
+                        <p>L'histoire de J. Robert Oppenheimer, le physicien qui a dirigé le Projet Manhattan...</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://www.savigny-le-temple.fr/fileadmin/_processed_/5/7/csm_Dune_deuxieme_partie_b9e90ffd9d.jpg" alt="Dune : Deuxième Partie">
+                    <div class="slide-info">
+                        <h2>Dune : Deuxième Partie</h2>
+                        <p>Paul Atreides s'unit à Chani et aux Fremen pour mener la révolte...</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_.jpg" alt="The Batman">
+                    <div class="slide-info">
+                        <h2>The Batman</h2>
+                        <p>Batman s'enfonce dans les ténèbres de Gotham pour traquer un tueur en série...</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_FMjpg_UX1000_.jpg" alt="Avengers: Endgame">
+                    <div class="slide-info">
+                        <h2>Avengers: Endgame</h2>
+                        <p>Après la défaite face à Thanos, les Avengers restants tentent le tout pour le tout...</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg" alt="Avengers: Infinity War">
+                    <div class="slide-info">
+                        <h2>Avengers: Infinity War</h2>
+                        <p>Alors que les Avengers et leurs alliés ont continué à protéger le monde...</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://image.tmdb.org/t/p/w500/qJZ8WF9VLs7hGq6QH6W7vJZ.jpg" alt="The Boys">
+                    <div class="slide-info">
+                        <h2>The Boys</h2>
+                        <p>Les amis Dwayne et Billy font un voyage au Mexique pour célébrer leur diplôme...</p>
+                    </div>
+                </div>
+            </div>
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        </section>
+    </main>
+
+    <script src="slideshow.js"></script>
+</body>
+</html>
